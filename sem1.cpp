@@ -113,7 +113,7 @@ void test_Power()
 
 int main()
 {
-	test_Power();
+	test_euclid();
 
 	return 0;
 }

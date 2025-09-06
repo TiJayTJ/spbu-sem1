@@ -123,13 +123,13 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\chinese_reminder.cpp" />
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\Degree.cpp" />
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\legendre.cpp" />
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\linear_diophantine.cpp" />
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\pow.cpp" />
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\quadratic_solution.cpp" />
+    <ClCompile Include="chinese_reminder.cpp" />
+    <ClCompile Include="Degree.cpp" />
     <ClCompile Include="euclid.cpp" />
+    <ClCompile Include="legendre.cpp" />
+    <ClCompile Include="linear_diophantine.cpp" />
+    <ClCompile Include="pow.cpp" />
+    <ClCompile Include="quadratic_solution.cpp" />
     <ClCompile Include="sem1.cpp" />
   </ItemGroup>
   <ItemGroup>

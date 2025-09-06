@@ -21,22 +21,22 @@
     <ClCompile Include="euclid.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\pow.cpp">
+    <ClCompile Include="pow.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\linear_diophantine.cpp">
+    <ClCompile Include="quadratic_solution.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\chinese_reminder.cpp">
+    <ClCompile Include="linear_diophantine.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\quadratic_solution.cpp">
+    <ClCompile Include="legendre.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\legendre.cpp">
+    <ClCompile Include="Degree.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\Projects\Semester1\Project_on_C++\Degree.cpp">
+    <ClCompile Include="chinese_reminder.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>
